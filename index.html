@@ -944,7 +944,7 @@
               </div>
             </div>
 
-            <!-- PROJECT 2: SCHOOL MANAGEMENT & ADMISSION SYSTEM -->
+            <!-- PROJECT 4: SCHOOL ADMISSION SYSTEM -->
             <div
               class="stacked-card glass-panel rounded-3xl p-6 sm:p-10 border border-slate-800 shadow-2xl relative overflow-hidden"
               data-tilt>
@@ -958,7 +958,7 @@
                   <div class="flex flex-wrap items-center gap-3">
                     <span
                       class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/30">
-                      Dual-Portal React & Node Architecture
+                      ASP.NET Core (.NET 10) &amp; PostgreSQL 16
                     </span>
                     <span
                       class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold live-status-badge">
@@ -968,15 +968,16 @@
                   </div>
 
                   <div>
-                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white">School Management & Admission System</h3>
-                    <p class="text-sm font-mono text-slate-400 mt-1">Multi-Role Applicant Onboarding & Administrative
-                      Operations Platform</p>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white">School Admission System — Onnorokom Ideal
+                      School</h3>
+                    <p class="text-sm font-mono text-slate-400 mt-1">Real-Time Seat-Hold Engine &amp; Bilingual
+                      Admission Portal</p>
                   </div>
 
                   <p class="text-sm text-slate-300 leading-relaxed font-light">
-                    High-availability academic admission platform supporting self-service applicant onboarding,
-                    multi-tier document verification, student record management, and granular role-based administrative
-                    auditing.
+                    Real-time, first-come-first-served school admission web application built with ASP.NET Core (.NET
+                    10), PostgreSQL 16, and React 18 TypeScript—featuring 10-minute temporary seat holds, multi-instance
+                    race-condition safety, and a bilingual English &amp; বাংলা UI.
                   </p>
 
                   <!-- Technical Highlights -->
@@ -986,58 +987,60 @@
                         viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                       </svg>
-                      <span><strong>Applicant Portal:</strong> Multi-step student registration, document upload
-                        pipeline, and real-time application tracker.</span>
+                      <span><strong>10-Minute Temporary Seat Holds:</strong> Places a live countdown hold when a
+                        student applies; expired or cancelled holds automatically return seats to the open pool.</span>
                     </div>
                     <div class="flex items-start gap-2">
                       <svg class="w-4 h-4 text-indigo-400 mt-0.5 shrink-0" fill="none" stroke="currentColor"
                         viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                       </svg>
-                      <span><strong>Dedicated Admin Portal:</strong> Staff auditing, admission approval workflows, fee
-                        verification, and reporting.</span>
+                      <span><strong>Distributed Race-Condition Safety:</strong> Database-level row locking and
+                        transaction serialization verified across multiple concurrent backend instances sharing
+                        PostgreSQL 16.</span>
                     </div>
                     <div class="flex items-start gap-2">
                       <svg class="w-4 h-4 text-indigo-400 mt-0.5 shrink-0" fill="none" stroke="currentColor"
                         viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                       </svg>
-                      <span><strong>Decoupled Backend API:</strong> RESTful microservice handling authentication,
-                        transaction isolation, and Neon Postgres pooling.</span>
+                      <span><strong>Separated Student &amp; Admin Portals:</strong> Bilingual (English &amp; বাংলা)
+                        public admission portal paired with a dedicated <code>/admin</code> dashboard for class quotas,
+                        live occupancy, and hold logs.</span>
                     </div>
                   </div>
 
                   <!-- Tech Badges -->
                   <div class="flex flex-wrap gap-2 pt-2">
-                    <span
-                      class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">React.js</span>
-                    <span
-                      class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Node.js</span>
-                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Express
-                      REST API</span>
-                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Neon
-                      Serverless PostgreSQL</span>
-                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">JWT
-                      Security</span>
-                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Tailwind
-                      CSS</span>
+                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">ASP.NET
+                      Core (.NET 10)</span>
+                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">PostgreSQL
+                      16</span>
+                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">React 18
+                      + TypeScript</span>
+                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Row-Level
+                      Locking</span>
+                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Bilingual
+                      (EN / বাংলা)</span>
+                    <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-800/80 text-indigo-300">Docker
+                      Multi-Instance</span>
                   </div>
                 </div>
 
-                <!-- Right Column: Portal Links & Endpoint Access -->
+                <!-- Right Column: Portal Links & Repository -->
                 <div class="lg:col-span-5 space-y-4">
 
                   <div class="p-5 rounded-2xl glass-card border border-indigo-500/30 bg-slate-950/70 space-y-3">
                     <div
                       class="text-xs font-mono font-bold text-white uppercase tracking-wider border-b border-slate-800 pb-2">
-                      Deployed Portals & Endpoints
+                      Deployed Portals &amp; Repository
                     </div>
 
                     <div class="space-y-2 text-xs">
-                      <a href="https://school-admission-6bz8.onrender.com" target="_blank"
+                      <a href="https://school-admission-6bz8.onrender.com/" target="_blank" rel="noopener noreferrer"
                         class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 flex items-center justify-between group transition-colors">
                         <div>
-                          <div class="font-bold text-white group-hover:text-indigo-400">Frontend Portal</div>
+                          <div class="font-bold text-white group-hover:text-indigo-400">Live Student Portal</div>
                           <div class="text-[11px] text-slate-400 font-mono">school-admission-6bz8.onrender.com</div>
                         </div>
                         <svg class="w-4 h-4 text-indigo-400 transition-transform group-hover:translate-x-1" fill="none"
@@ -1047,9 +1050,10 @@
                       </a>
 
                       <a href="https://school-admission-6bz8.onrender.com/admin" target="_blank"
+                        rel="noopener noreferrer"
                         class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 flex items-center justify-between group transition-colors">
                         <div>
-                          <div class="font-bold text-white group-hover:text-indigo-400">Admin Portal</div>
+                          <div class="font-bold text-white group-hover:text-indigo-400">Live Admin Dashboard</div>
                           <div class="text-[11px] text-slate-400 font-mono">.../admin</div>
                         </div>
                         <svg class="w-4 h-4 text-indigo-400 transition-transform group-hover:translate-x-1" fill="none"
@@ -1058,12 +1062,12 @@
                         </svg>
                       </a>
 
-                      <a href="https://school-management-system-r060.onrender.com" target="_blank"
+                      <a href="https://github.com/KrishnaKamolRoyShuvo/School-Management-System" target="_blank"
+                        rel="noopener noreferrer"
                         class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 flex items-center justify-between group transition-colors">
                         <div>
-                          <div class="font-bold text-white group-hover:text-indigo-400">Backend REST API</div>
-                          <div class="text-[11px] text-slate-400 font-mono">school-management-system-r060.onrender.com
-                          </div>
+                          <div class="font-bold text-white group-hover:text-indigo-400">GitHub Repository</div>
+                          <div class="text-[11px] text-slate-400 font-mono">School-Management-System</div>
                         </div>
                         <svg class="w-4 h-4 text-indigo-400 transition-transform group-hover:translate-x-1" fill="none"
                           stroke="currentColor" viewBox="0 0 24 24">
@@ -1076,8 +1080,8 @@
                   <!-- Database Instance -->
                   <div
                     class="p-3.5 rounded-xl glass-card border border-slate-800 text-xs font-mono text-slate-400 flex items-center justify-between">
-                    <span>Database Instance:</span>
-                    <span class="text-cyan-400 font-semibold">Neon Serverless (neondb)</span>
+                    <span>Database Engine:</span>
+                    <span class="text-cyan-400 font-semibold">PostgreSQL 16 (Row-Level Locks)</span>
                   </div>
 
                 </div>
