@@ -3986,18 +3986,29 @@ void main() {
 </div>`,projects:()=>`
 <div class="text-slate-300 space-y-2">
   <div>
-    <span class="text-cyan-400 font-bold">1. MicroShift (Job Portal & Escrow):</span><br>
-    ASP.NET Core MVC, SignalR, Stripe Escrow, Leaflet.js, Neon PostgreSQL.<br>
+    <span class="text-cyan-400 font-bold">1. School Management System ERP (10-Role Enterprise):</span><br>
+    ASP.NET Core (.NET 10), PostgreSQL 16, React TS, TOTP 2FA, AES-256-GCM, Double-Entry Accounting.<br>
+    Live Sandbox: <a href="https://school-management-system-erp-1.onrender.com/" target="_blank" class="text-emerald-400 underline">school-management-system-erp-1.onrender.com</a> (Demo 2FA: 000000)
+  </div>
+  <div>
+    <span class="text-cyan-400 font-bold">2. ReadmePrism (GitHub Profile README &amp; SVG Studio):</span><br>
+    Astro 7, React 19, TypeScript, Cloudflare Workers, Local PDF/DOCX CV Parser, IndexedDB.<br>
+    Live Studio: <a href="https://krishnakamolroyshuvo.github.io/readmeprism/" target="_blank" class="text-emerald-400 underline">krishnakamolroyshuvo.github.io/readmeprism</a>
+  </div>
+  <div>
+    <span class="text-cyan-400 font-bold">3. MicroShift (Job Portal &amp; Escrow):</span><br>
+    ASP.NET Core MVC, SignalR, Stripe Escrow, Leaflet.js, Neon PostgreSQL, Docker.<br>
     Live Demo: <a href="https://microshift.onrender.com" target="_blank" class="text-emerald-400 underline">microshift.onrender.com</a> (Admin: admin112@microshift.com / Pass@1234)
   </div>
   <div>
-    <span class="text-cyan-400 font-bold">2. School Management & Admission:</span><br>
-    React, Node.js, Express, Neon PostgreSQL. Dual-portal student & admin platform.<br>
-    Live Demo: <a href="https://school-admission-6bz8.onrender.com" target="_blank" class="text-emerald-400 underline">school-admission-6bz8.onrender.com</a>
+    <span class="text-cyan-400 font-bold">4. School Admission System (Onnorokom Ideal School):</span><br>
+    ASP.NET Core (.NET 10), PostgreSQL 16 (Row-Level Locking), React 18 TS, 10-min seat holds, Bilingual EN/বাংলা.<br>
+    Live Demo: <a href="https://school-admission-6bz8.onrender.com/" target="_blank" class="text-emerald-400 underline">school-admission-6bz8.onrender.com</a>
   </div>
   <div>
-    <span class="text-cyan-400 font-bold">3. Smart Car Parking System:</span><br>
-    MERN Stack, dynamic surge pricing algorithm, real-time slot reservation.
+    <span class="text-cyan-400 font-bold">5. Car Parking Management System ERP:</span><br>
+    Next.js, NestJS, Flutter, PostgreSQL + PostGIS, Redis TTL holds, Dynamic Pricing.<br>
+    Architecture: <a href="https://github.com/KrishnaKamolRoyShuvo/Car-Parking-Management-System-ERP" target="_blank" class="text-emerald-400 underline">github.com/.../Car-Parking-Management-System-ERP</a>
   </div>
 </div>`,research:()=>`
 <div class="text-slate-300 space-y-2">
